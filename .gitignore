@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Build outputs
+build/
+dist/
+
+# Local editor settings
+.vscode/
+
+# Office temporary files
+~$*
+
+# Course/private documents are not needed for the source repository
+*.pptx
+*.pdf
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller logs/cache
+*.log
+
+# Release archives
+*.zip
